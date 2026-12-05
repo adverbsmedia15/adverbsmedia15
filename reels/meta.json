@@ -1,27 +1,42 @@
 [
- {
-  "id": "d01",
-  "title": "Anthropic ne agla bada AI model 6 hafte aage badhaya",
-  "caption": "Anthropic ne agla bada AI model 6 hafte aage badhaya 🚨\n\nCEO Dario Amodei ke mutabik next frontier model ki training November se January mein shift hogi. Wajah: model weights ki security aur alignment ka kaam — koi safety incident nahi.\n\nIska matlab: AI ki race mein ab speed ke saath safety par bhi baat ho rahi hai.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\n\nSource: company ka public essay, media reports.\n\n#AINews #Anthropic #Claude #AI #Hinglish #Nagpur"
- },
- {
-  "id": "d02",
-  "title": "OpenAI ne superintelligence par limit ka prastav rakha",
-  "caption": "OpenAI ne superintelligence par limit ka prastav rakha 🚨\n\nSam Altman aur Greg Brockman ke lekh mein kaha gaya ki AI insaan se kitna aage ja sakta hai, us par limits honi chahiye. Company ne ye bhi maana ki usne September mein apne sabse advanced model ki training roki thi.\n\nKoi enforcement mechanism nahi bataya gaya.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\n\nSource: company ka public lekh, media reports.\n\n#AINews #OpenAI #AI #Hinglish #Nagpur"
- },
- {
-  "id": "d03",
-  "title": "Cursor ab Grok Build ban gaya",
-  "caption": "Cursor ab Grok Build ban gaya 🚨\n\nReports ke mutabik SpaceX ne $60 billion mein Cursor khareeda tha. Ab uske coding products ka naam Grok Build ho gaya hai. 7 December se Slack aur GitHub par @cursor ki jagah @build likhna hoga.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\n\nSource: media reports, company announcement.\n\n#AINews #Cursor #GrokBuild #SpaceX #AI #Hinglish #Nagpur"
- },
- {
-  "id": "d04",
-  "title": "NVIDIA ka naya rule: GPU ki location prove karni hogi 📍 #AINews",
-  "caption": "NVIDIA ka naya rule 📍 Reports ke mutabik, US ke bahar ke cloud providers ko ab apni GPU ki location prove karne wala tool use karna hoga, taaki chips ki taskari/diversion rokne mein madad mile. Company ne ek naya chief compliance officer ka post bhi banaya hai.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\nSource: media reports, company statement.\n#AINews #NVIDIA #AI #GPU #TechNews #AdverbsMedia"
- },
- {
-  "id": "d05",
-  "title": "Europe mein AI content par label zaroori 🏷️ #AINews",
-  "caption": "Europe mein ab AI se bane content par label lagana zaroori 🏷️ Reports ke mutabik, AI se bane photo, video aur audio (deepfake bhi) ko clearly label karna hoga. Jo AI systems pehle se market mein the, unke liye deadline 2 December 2026 thi. Creative, satire ya fiction jaise kaam ko kuch chhoot hai.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\nSource: media reports, EU AI Act guidelines.\n#AINews #AI #EUAIAct #Deepfake #TechNews #AdverbsMedia"
- }
+  {
+    "id": "d01",
+    "title": "Anthropic ne agla bada AI model 6 hafte aage badhaya",
+    "caption": "Anthropic ne agla bada AI model 6 hafte aage badhaya 🚨\n\nCEO Dario Amodei ke mutabik next frontier model ki training November se January mein shift hogi. Wajah: model weights ki security aur alignment ka kaam — koi safety incident nahi.\n\nIska matlab: AI ki race mein ab speed ke saath safety par bhi baat ho rahi hai.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\n\nSource: company ka public essay, media reports.\n\n#AINews #Anthropic #Claude #AI #Hinglish #Nagpur"
+  },
+  {
+    "id": "d02",
+    "title": "OpenAI ne superintelligence par limit ka prastav rakha",
+    "caption": "OpenAI ne superintelligence par limit ka prastav rakha 🚨\n\nSam Altman aur Greg Brockman ke lekh mein kaha gaya ki AI insaan se kitna aage ja sakta hai, us par limits honi chahiye. Company ne ye bhi maana ki usne September mein apne sabse advanced model ki training roki thi.\n\nKoi enforcement mechanism nahi bataya gaya.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\n\nSource: company ka public lekh, media reports.\n\n#AINews #OpenAI #AI #Hinglish #Nagpur"
+  },
+  {
+    "id": "d03",
+    "title": "Cursor ab Grok Build ban gaya",
+    "caption": "Cursor ab Grok Build ban gaya 🚨\n\nReports ke mutabik SpaceX ne $60 billion mein Cursor khareeda tha. Ab uske coding products ka naam Grok Build ho gaya hai. 7 December se Slack aur GitHub par @cursor ki jagah @build likhna hoga.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\n\nSource: media reports, company announcement.\n\n#AINews #Cursor #GrokBuild #SpaceX #AI #Hinglish #Nagpur"
+  },
+  {
+    "id": "d04",
+    "title": "NVIDIA ka naya rule: GPU ki location prove karni hogi 📍 #AINews",
+    "caption": "NVIDIA ka naya rule 📍 Reports ke mutabik, US ke bahar ke cloud providers ko ab apni GPU ki location prove karne wala tool use karna hoga, taaki chips ki taskari/diversion rokne mein madad mile. Company ne ek naya chief compliance officer ka post bhi banaya hai.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\nSource: media reports, company statement.\n#AINews #NVIDIA #AI #GPU #TechNews #AdverbsMedia"
+  },
+  {
+    "id": "d05",
+    "title": "Europe mein AI content par label zaroori 🏷️ #AINews",
+    "caption": "Europe mein ab AI se bane content par label lagana zaroori 🏷️ Reports ke mutabik, AI se bane photo, video aur audio (deepfake bhi) ko clearly label karna hoga. Jo AI systems pehle se market mein the, unke liye deadline 2 December 2026 thi. Creative, satire ya fiction jaise kaam ko kuch chhoot hai.\n\nRoz ek nayi AI news — Follow karo Adverbs Media.\nSource: media reports, EU AI Act guidelines.\n#AINews #AI #EUAIAct #Deepfake #TechNews #AdverbsMedia"
+  },
+  {
+    "id": "d06",
+    "title": "AI se 2 minute mein test paper banao 📝 #AITips #Coaching #ChatGPT",
+    "caption": "Coaching chalate ho? ChatGPT ko class aur topic batao — 50 sawaal, MCQ aur answer key taiyar! 📝\n\nRoz ek nayi AI tip — Follow karo Adverbs Media. 📞 75172 78456\n\n#AITips #CoachingTips #ChatGPT #AdverbsMedia #Nagpur"
+  },
+  {
+    "id": "d07",
+    "title": "AI se 30 din ka skill roadmap 🚀 #AITips #SkillDevelopment",
+    "caption": "Skill badhani hai? AI ko apna lakshya batao — 30 din ka roadmap, daily task aur free resources milenge! 🚀\n\nRoz ek nayi AI tip — Follow karo Adverbs Media. 📞 75172 78456\n\n#AITips #SkillDevelopment #Roadmap #AdverbsMedia #Nagpur"
+  },
+  {
+    "id": "d08",
+    "title": "Parents ko follow-up message seconds mein ⚡ #AITips #Coaching",
+    "caption": "Parents ko follow-up bhaari lagta hai? Student ka naam aur baat batao — AI seconds mein message bana dega! ⚡\n\nRoz ek nayi AI tip — Follow karo Adverbs Media. 📞 75172 78456\n\n#AITips #CoachingTips #ParentsFollowUp #AdverbsMedia #Nagpur"
+  }
 ]
